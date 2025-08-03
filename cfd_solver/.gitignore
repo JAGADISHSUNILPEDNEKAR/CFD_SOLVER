@@ -1,0 +1,69 @@
+# Compiled files
+*.o
+*.mod
+*.a
+*.so
+*.dylib
+*.exe
+
+# Build directories
+obj/
+bin/
+build/
+dist/
+*.egg-info/
+
+# Output files
+output/
+results/
+*.vtk
+*.vtu
+*.csv
+*.dat
+*.h5
+*.hdf5
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg
+
+# Documentation
+docs/_build/
+docs/api/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Profiling
+*.prof
+gmon.out
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+modules/
+
+# Test results
+tests/test_results/
+tests/*.out
+
+# System files
+.DS_Store
+Thumbs.db

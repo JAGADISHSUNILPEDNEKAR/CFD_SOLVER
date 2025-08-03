@@ -1,0 +1,54 @@
+# Configuration for Turbulent Channel Flow
+case_name: channel_flow_turbulent
+mesh_file: channel_mesh.dat
+output_dir: output_channel
+
+# Problem setup
+ndim: 3
+steady_state: false
+compressible: false
+
+# Physical properties
+density: 1.225      # Air at standard conditions
+viscosity: 1.8e-5   # Air viscosity
+
+# Time settings
+dt_initial: 0.001
+max_time: 50.0
+max_timesteps: 50000
+adaptive_dt: true
+cfl_number: 0.5
+
+# Discretization
+spatial_scheme: central
+temporal_scheme: crank_nicolson
+gradient_scheme: 1
+
+# Solver settings
+pressure_velocity_coupling: PISO
+max_inner_iterations: 50
+convergence_tolerance: 1.0e-5
+
+# Relaxation factors
+relaxation_u: 0.8
+relaxation_v: 0.8
+relaxation_w: 0.8
+relaxation_p: 0.5
+
+# Turbulence
+turbulence_enabled: true
+turbulence_model: k-epsilon
+turbulent_prandtl: 0.9
+turbulent_schmidt: 0.7
+
+# Output settings
+output_frequency: 500
+diagnostic_frequency: 50
+log_frequency: 10
+log_level: info
+output_format: vtk
+
+# Parallel
+parallel_enabled: true
+nprocs: 4
+domain_decomposition: 1

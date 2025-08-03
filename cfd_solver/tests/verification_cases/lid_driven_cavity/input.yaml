@@ -1,0 +1,48 @@
+# Configuration for Lid-Driven Cavity Flow
+case_name: lid_driven_cavity
+mesh_file: cavity_mesh.dat
+output_dir: output_cavity
+
+# Problem setup
+ndim: 2
+steady_state: true
+compressible: false
+
+# Physical properties
+density: 1.0
+viscosity: 0.01  # Re = 100
+
+# Time settings (for transient)
+dt_initial: 0.01
+max_time: 100.0
+max_timesteps: 10000
+adaptive_dt: true
+cfl_number: 0.8
+
+# Discretization
+spatial_scheme: upwind
+temporal_scheme: euler_implicit
+gradient_scheme: 1
+
+# Solver settings
+pressure_velocity_coupling: SIMPLE
+max_inner_iterations: 100
+convergence_tolerance: 1.0e-6
+
+# Relaxation factors
+relaxation_u: 0.7
+relaxation_v: 0.7
+relaxation_p: 0.3
+
+# Turbulence
+turbulence_enabled: false
+
+# Output settings
+output_frequency: 100
+diagnostic_frequency: 10
+log_frequency: 1
+log_level: info
+output_format: vtk
+
+# Parallel
+parallel_enabled: false
